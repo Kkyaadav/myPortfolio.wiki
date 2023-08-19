@@ -1,1 +1,1 @@
-![](graduation.gif)![](kke.png)Welcome to the myPortfolio wiki!
+![](back.svg)![](graduation.gif)![](kke.png)Welcome to the myPortfolio wiki!
