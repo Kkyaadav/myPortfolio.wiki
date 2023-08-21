@@ -1,1 +1,1 @@
-![](implementation.gif![](kk4.jpg))![](5124556.jpg)![](J5A.gif)![](back.svg)![](graduation.gif)![](kke.png)Welcome to the myPortfolio wiki!
+![](vecteezy_3d-python-programming-language-logo_12697295_638.png)![](implementation.gif![](kk4.jpg))![](5124556.jpg)![](J5A.gif)![](back.svg)![](graduation.gif)![](kke.png)Welcome to the myPortfolio wiki!
